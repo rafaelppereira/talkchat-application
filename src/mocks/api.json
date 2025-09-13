@@ -1,0 +1,329 @@
+{
+  "users": [
+    {
+      "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+      "name": "Bernardo Padilha",
+      "avatarUrl": "https://github.com/bernardopadilha.png"
+    },
+    {
+      "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+      "name": "Rafael Pereira",
+      "avatarUrl": "https://github.com/rafaelppereira.png"
+    }
+  ],
+  "channels": [
+    {
+      "type": "channel",
+      "title": "Favoritos",
+      "options": [
+        {
+          "id": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+          "icon": "LockIcon",
+          "title": "sales-dealdesk",
+          "countMessages": 0
+        },
+        {
+          "id": "c1f8b48e-2e33-4d4e-9c2d-5b0f3c7f9a11",
+          "icon": "LockIcon",
+          "title": "sara-zoe-1-1",
+          "countMessages": 0
+        },
+        {
+          "id": "d3a1e7f4-0b2a-4f5f-8f1a-6f0b3a1e9c22",
+          "icon": "HashIcon",
+          "title": "sales-help",
+          "countMessages": 0
+        },
+        {
+          "id": "f7c9d3a6-1e5b-4f6f-9b3c-2a1d4e5f7b33",
+          "icon": "HashIcon",
+          "title": "sales-announcements",
+          "countMessages": 0
+        },
+        {
+          "id": "a2b3c4d5-6e7f-4890-8a1b-2c3d4e5f6a44",
+          "icon": "HashIcon",
+          "title": "sales-amer-west",
+          "countMessages": 0
+        }
+      ]
+    },
+    {
+      "type": "channel",
+      "title": "Eventos",
+      "options": [
+        {
+          "id": "8a0a71ba-6e26-4456-a14b-90da85fd4645",
+          "icon": "HashIcon",
+          "title": "acct-mooncorp",
+          "countMessages": 1
+        },
+        {
+          "id": "b5c6d7e8-1f2a-4b3c-9d4e-5f6a7b8c9d55",
+          "icon": "HashIcon",
+          "title": "acct-midtech",
+          "countMessages": 2
+        },
+        {
+          "id": "c9d0e1f2-3a4b-5c6d-7e8f-9a0b1c2d3e66",
+          "icon": "LockIcon",
+          "title": "quarterly-planning",
+          "countMessages": 0
+        },
+        {
+          "id": "d1e2f3a4-5b6c-7d8e-9f0a-1b2c3d4e5f77",
+          "icon": "HashIcon",
+          "title": "support-triage",
+          "countMessages": 0
+        },
+        {
+          "id": "e5f6a7b8-9c0d-1e2f-3a4b-5c6d7e8f9a88",
+          "icon": "HashIcon",
+          "title": "ext-abcservices",
+          "countMessages": 0
+        }
+      ]
+    },
+    {
+      "id": "81197d82-8b21-48f6-989b-22c4099d5cb4",
+      "type": "directMessage",
+      "title": "Mensagens diretas"
+    }
+  ],
+  "messages": [
+    {
+      "id": "282791ae-b47f-435d-aaf8-886131abfadd",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+        "name": "Bernardo Padilha",
+        "avatarUrl": "https://github.com/bernardopadilha.png"
+      },
+      "content": {
+        "message": "não da para ter noção tem mto detalhe nego",
+        "timestamp": "2025-08-21T20:29:00.000Z"
+      }
+    },
+    {
+      "id": "5bef5d6a-a6a4-4ec8-b323-f94f6d86fcb0",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+        "name": "Bernardo Padilha",
+        "avatarUrl": "https://github.com/bernardopadilha.png"
+      },
+      "content": {
+        "message": "ta demais",
+        "timestamp": "2025-08-21T20:29:00.000Z"
+      }
+    },
+    {
+      "id": "2f4f38b4-14e0-406f-8494-cd07e5ef6e7f",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+        "name": "Bernardo Padilha",
+        "avatarUrl": "https://github.com/bernardopadilha.png"
+      },
+      "content": {
+        "message": "spa o melhor front que já fiz",
+        "timestamp": "2025-08-21T20:29:00.000Z"
+      }
+    },
+    {
+      "id": "b2ee7c26-bdb3-479a-b55d-6081c510615a",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "brabooo",
+        "timestamp": "2025-08-21T20:29:00.000Z"
+      }
+    },
+    {
+      "id": "f102903c-c233-401e-9be9-8d47ec31e125",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "ficou massa demais mano",
+        "timestamp": "2025-08-21T20:29:00.000Z"
+      }
+    },
+    {
+      "id": "a797c410-44a7-4d58-a1df-5acd6491966e",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+        "name": "Bernardo Padilha",
+        "avatarUrl": "https://github.com/bernardopadilha.png"
+      },
+      "content": {
+        "message": "viado",
+        "timestamp": "2025-08-21T20:29:00.000Z"
+      }
+    },
+    {
+      "id": "baade4bc-5392-4a12-9734-65d284be1e4a",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+        "name": "Bernardo Padilha",
+        "avatarUrl": "https://github.com/bernardopadilha.png"
+      },
+      "content": {
+        "message": "me tira uma duvida",
+        "timestamp": "2025-08-21T20:29:00.000Z"
+      }
+    },
+    {
+      "id": "7237a28c-c9a2-4b55-b18f-4b24c37d8ea5",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "e foca na usabilidade",
+        "timestamp": "2025-08-21T20:29:00.000Z"
+      }
+    },
+    {
+      "id": "7237a28c-c9a2-4b55-b18f-4b24c37d8ea5",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "diferencial gigante",
+        "timestamp": "2025-08-21T20:30:00.000Z"
+      }
+    },
+    {
+      "id": "83ef4ffb-f9a9-4939-927f-f31a6b271f01",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+        "name": "Bernardo Padilha",
+        "avatarUrl": "https://github.com/bernardopadilha.png"
+      },
+      "content": {
+        "message": "lembra aquela animação no scroll de um card que ele da um zomm?",
+        "timestamp": "2025-08-21T20:30:00.000Z"
+      }
+    },
+    {
+      "id": "68442104-4944-44be-ab83-91eaf22d7f08",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "scale",
+        "timestamp": "2025-08-21T20:30:00.000Z"
+      }
+    },
+    {
+      "id": "f377738a-8544-4af6-8fe7-f9f92cdb2708",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+        "name": "Bernardo Padilha",
+        "avatarUrl": "https://github.com/bernardopadilha.png"
+      },
+      "content": {
+        "message": "valeuu meu mano",
+        "timestamp": "2025-08-21T20:30:00.000Z"
+      }
+    },
+    {
+      "id": "931cc281-c3c4-4b83-afd4-d79597fa6195",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "25490cd7-2dc7-4193-bdf0-2c60ddf32f15",
+        "name": "Bernardo Padilha",
+        "avatarUrl": "https://github.com/bernardopadilha.png"
+      },
+      "content": {
+        "message": "bom dia mano",
+        "timestamp": "2025-08-22T11:12:00.000Z"
+      }
+    },
+    {
+      "id": "91fa087a-4b5a-460b-b377-dba865618bfd",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "Fala mano, manda o papo",
+        "timestamp": "2025-08-22:13:02.000Z"
+      }
+    },
+    {
+      "id": "aaf4a330-da75-4f3e-af11-171efa83ee42",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "https://reactjs.org.",
+        "timestamp": "2025-08-22T14:36:21.937Z"
+      }
+    },
+    {
+      "id": "d7b4e87d-4682-4d7a-84ed-a3cbb334f6d1",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "Fala mano, acessa o link ai:\nhttps://www.npmjs.com/package/react-markdown/v/8.0.6",
+        "timestamp": "2025-08-22T14:39:38.076Z"
+      }
+    },
+    {
+      "id": "f5ca26f1-e5f6-42e8-b05b-c7b38b8a1013",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "_acessa_ esse link **porfavor**: https://www.npmjs.com/package/react-markdown/v/8.0.6",
+        "timestamp": "2025-08-22T14:40:42.335Z"
+      }
+    },
+    {
+      "id": "06396217-2c86-482d-8182-3f8aa2dfd664",
+      "channelId": "80f047b3-488d-4cdf-8fd4-4672c213b795",
+      "from": {
+        "id": "4368690d-fe78-4b84-b5f8-2aa3e65216a9",
+        "name": "Rafael Pereira",
+        "avatarUrl": "https://github.com/rafaelppereira.png"
+      },
+      "content": {
+        "message": "Testando",
+        "timestamp": "2025-08-22T17:14:26.716Z"
+      }
+    }
+  ]
+}
